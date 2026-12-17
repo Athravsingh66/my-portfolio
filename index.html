@@ -1,313 +1,552 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Atharv Singh | Computer Science Student & Developer</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="logo.png">
+
+    <title>Athrav Singh | Portfolio</title>
+
+    <meta name="description"
+        content="Athrav Singh's personal portfolio. B.Tech Computer Science student, Python learner and aspiring software developer.">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
+
+    <!-- NAVBAR -->
+
     <header>
         <nav class="navbar">
-            <a href="#home" class="logo">Athrav<span>.</span></a>
+
+            <a href="#home" class="logo">
+                Athrav<span>.</span>
+            </a>
 
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Project</a></li>
-                <li><a href="#certificate">Certificates</a></li>
-                <li><a href="#contacts">Contact</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
+
+            <!-- THEME TOGGLE -->
+
+            <label class="theme-switch" title="Change theme">
+                <input type="checkbox" id="themeToggle">
+                <span class="slider"></span>
+            </label>
+
         </nav>
     </header>
 
+
     <main>
+
+        <!-- HOME SECTION -->
+
         <section id="home" class="home-content">
+
+            <!-- PROFILE PHOTO FIRST -->
+
+            <div class="hero-card">
+
+                <img src="assets/profile_photo/my_photo.jpeg"
+                    alt="Athrav Singh"
+                    class="profile-img">
+
+            </div>
+
+
+            <!-- INTRODUCTION -->
+
             <div class="hero-text">
-                <p class small-text>HELLO, I'M</p>
+
+                <p class="small-text">HELLO, I'M</p>
+
                 <h1>Athrav Singh</h1>
-                <h2>B.Tech. CSE Student &amp; Python Learner</h2>
+
+                <h2>B.Tech CSE Student & Python Learner</h2>
+
                 <p>
-                    Computer Science student focused on building practical projects,
-                    strengthening programming fundamentals, and exploring AI and
-                    automation.
+                    Computer Science student focused on building
+                    practical projects, strengthening programming
+                    fundamentals, and exploring AI and automation.
                 </p>
 
                 <div class="hero-button">
-                    <a href="#projects" class="btn primary">View Project</a>
-                    <a href="#contacts" class="btn secondary">Connect</a>
+
+                    <a href="#projects" class="btn primary">
+                        View Projects
+                    </a>
+
+                    <a href="#contact" class="btn secondary">
+                        Contact Me
+                    </a>
+
                 </div>
+
             </div>
 
-            <div class="hero-card">
-                <div class="avatar">AS</div>
-                <h3>Computer Science</h3>
-                <p>Learning • Building • Solving</p>
-            </div>
         </section>
 
-        <section id="about" class="about-content">
-            <div>
-                <p>
-                    I am a B.Tech Computer Science and Engineering student at IMS
-                    Engineering College, Ghaziabad. I enjoy learning programming
-                    through problem solving and practical projects.
-                </p>
+
+        <!-- ABOUT SECTION -->
+
+        <section id="about" class="section">
+
+            <div class="section-heading">
+
+                <p>GET TO KNOW ME</p>
+
+                <h2>About Me</h2>
+
+                <span>A little introduction about myself.</span>
+
+            </div>
+
+
+            <div class="about-content">
 
                 <p>
-                    My current focus is Python, C/C++, Data Structures and Algorithms,
-                    web fundamentals, and AI-related technologies. I am also
-                    interested in automation.
+                    I am a B.Tech Computer Science and Engineering
+                    student at IMS Engineering College, Ghaziabad.
+
+                    I enjoy learning programming, solving problems
+                    and developing practical projects.
+
+                    Currently, I am improving my Python and
+                    Data Structures and Algorithms skills while
+                    exploring Artificial Intelligence and automation.
                 </p>
+
 
                 <div class="about-details">
+
                     <div>
-                        <strong>Degree</strong><span>B.Tech. CSE</span>
+                        <strong>Education</strong>
+                        <span>B.Tech Computer Science Engineering</span>
                     </div>
+
                     <div>
-                        <strong>College</strong><span>IMS Engineering College</span>
+                        <strong>College</strong>
+                        <span>IMS Engineering College, Ghaziabad</span>
                     </div>
+
                     <div>
-                        <strong>Location</strong><span>Ghaziabad</span>
+                        <strong>Programming</strong>
+                        <span>Python, C, C++</span>
                     </div>
+
                     <div>
-                        <strong>Focus</strong><span>Python • DSA • AI</span>
+                        <strong>Interests</strong>
+                        <span>AI, Automation and Software Development</span>
                     </div>
+
                 </div>
+
             </div>
+
         </section>
 
-        <section id="skills" class="skills-details">
-            <div class="skills-heading">
-                <p>MY SKILLS</p>
-                <h2>Technologies I am Learnig</h2>
+
+        <!-- SKILLS SECTION -->
+
+        <section id="skills" class="section">
+
+            <div class="section-heading">
+
+                <p>WHAT I KNOW</p>
+
+                <h2>My Skills</h2>
+
+                <span>Technologies and concepts I am learning.</span>
+
             </div>
+
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <span>01</span>
+                    <h3>Programming</h3>
+                    <p>Python, C and C++</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>02</span>
+                    <h3>Data Structures</h3>
+                    <p>Arrays, Strings, Searching and Sorting</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>03</span>
+                    <h3>Web Development</h3>
+                    <p>HTML, CSS and JavaScript Basics</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>04</span>
+                    <h3>AI & Automation</h3>
+                    <p>AI Tools, Prompt Engineering and Automation</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>05</span>
+                    <h3>Developer Tools</h3>
+                    <p>VS Code, Git and GitHub</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>06</span>
+                    <h3>Computer Science</h3>
+                    <p>DBMS, OOP, Computer Networks and COA Basics</p>
+                </div>
+
+            </div>
+
         </section>
 
-        <div class="skills-grid">
-            <article class="skill-card">
-                <span>01</span>
-                <h3>Programming</h3>
-                <p>Python C, C++</p>
-            </article>
 
-            <article class="skill-card">
-                <span>02</span>
-                <h3>DSA</h3>
-                <p>
-                    Arrays, strings, searching, sorting, linked lists, trees and
-                    problem solving.
-                </p>
-            </article>
+        <!-- PROJECTS SECTION -->
 
-            <article class="skill-card">
-                <span>03</span>
-                <h3>Web Development</h3>
-                <p>
-                    HTML, CSS , basic website structure and styling and baic concept og javascript also.
-                </p>
-            </article>
+        <section id="projects" class="section">
 
-            <article class="skill-card">
-                <span>04</span>
-                <h3>AI &amp; Automation</h3>
-                <p>
-                    Basic AI concepts, AI tools and interest in practical automation.
-                </p>
-            </article>
+            <div class="section-heading">
 
-            <article class="skill-card">
-                <span>05</span>
-                <h3>Tools</h3>
-                <p>Git, GitHub, VS Code and command-line development.</p>
-            </article>
+                <p>MY WORK</p>
 
-            <article class="skill-card">
-                <span>06</span>
-                <h3>Core CS</h3>
-                <p>
-                    Basic knowledge of OOP, DBMS, Computer Networks and Computer
-                    Organization.
-                </p>
-            </article>
-        </div>
+                <h2>Projects</h2>
+
+                <span>Some of the projects I have developed.</span>
+
+            </div>
+
+
+            <div class="projects-container">
+
+                <div class="project-card">
+
+                    <div class="project-header">
+                        <h3>Cafe Billing System</h3>
+                        <span>Python</span>
+                    </div>
+
+                    <p>
+                        A simple billing application that calculates
+                        customer orders and generates the total bill.
+                    </p>
+
+                </div>
+
+
+                <div class="project-card">
+
+                    <div class="project-header">
+                        <h3>Number Guess Tournament</h3>
+                        <span>Python</span>
+                    </div>
+
+                    <p>
+                        A number guessing game with attempts,
+                        scoring and tournament-style gameplay.
+                    </p>
+
+                </div>
+
+
+                <div class="project-card">
+
+                    <div class="project-header">
+                        <h3>Rock Paper Scissors</h3>
+                        <span>Python</span>
+                    </div>
+
+                    <p>
+                        A simple interactive game where the user
+                        competes against the computer.
+                    </p>
+
+                </div>
+
+
+                <div class="project-card">
+
+                    <div class="project-header">
+                        <h3>Voting System</h3>
+                        <span>Python</span>
+                    </div>
+
+                    <p>
+                        A basic voting application that accepts
+                        votes and displays election results.
+                    </p>
+
+                </div>
+
+
+                <div class="project-card">
+
+                    <div class="project-header">
+                        <h3>Library Management System</h3>
+                        <span>Python</span>
+                    </div>
+
+                    <p>
+                        A basic application for managing library
+                        books and maintaining book records.
+                    </p>
+
+                </div>
+
+            </div>
+
         </section>
 
-        <<!-- Projects Section -->
-            <section id="projects" class="projects-section">
-                <h2>My Projects</h2>
-                <p class="section-subtitle">
-                    Some of the projects I have built while learning Python and DSA.
+
+        <!-- CERTIFICATES SECTION -->
+
+        <section id="certificates" class="section">
+
+            <div class="section-heading">
+
+                <p>MY ACHIEVEMENTS</p>
+
+                <h2>Certificates</h2>
+
+                <span>Courses, workshops and certifications.</span>
+
+            </div>
+
+
+            <div class="certificates-container">
+
+                <div class="certificate-card">
+
+                    <h3>Python Basic</h3>
+
+                    <p class="certificate-issuer">
+                        HackerRank
+                    </p>
+
+                    <p>
+                        Certification covering fundamental Python
+                        programming concepts.
+                    </p>
+
+                </div>
+
+
+                <div class="certificate-card">
+
+                    <h3>AI Tools Workshop</h3>
+
+                    <p class="certificate-issuer">
+                        be10x
+                    </p>
+
+                    <p>
+                        Workshop focused on understanding and
+                        using AI productivity tools.
+                    </p>
+
+                </div>
+
+
+                <div class="certificate-card">
+
+                    <h3>Fundamentals of AI</h3>
+
+                    <p class="certificate-issuer">
+                        IBM SkillsBuild
+                    </p>
+
+                    <p>
+                        Introduction to Artificial Intelligence
+                        and its fundamental concepts.
+                    </p>
+
+                </div>
+
+
+                <div class="certificate-card">
+
+                    <h3>Getting Started with AI</h3>
+
+                    <p class="certificate-issuer">
+                        IBM SkillsBuild
+                    </p>
+
+                    <p>
+                        Introduction to AI technologies and
+                        their applications.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESUME SECTION -->
+
+        <section id="resume" class="section">
+
+            <div class="section-heading">
+
+                <p>MY EXPERIENCE & EDUCATION</p>
+
+                <h2>My Resume</h2>
+
+                <span>Download my resume to know more about me.</span>
+
+            </div>
+
+
+            <div class="resume-card">
+
+                <div class="resume-icon">📄</div>
+
+                <h3>My Resume</h3>
+
+                <p>
+                    Check out my education, skills,
+                    projects and achievements.
                 </p>
 
-                <div class="projects-container">
+                <a href="assets/resume/resume.pdf"
+                    download="Athrav_Singh_Resume.pdf"
+                    class="btn primary">
 
-                    <!-- Project 1 -->
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Cafe Billing System</h3>
-                            <span>Python</span>
-                        </div>
+                    Download Resume
 
-                        <p>
-                            A simple Python-based cafe billing system with menu,
-                            cart, ordering, discounts, and bill generation.
-                        </p>
-                    </div>
+                </a>
 
-                    <!-- Project 2 -->
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Number Guess Tournament</h3>
-                            <span>Python</span>
-                        </div>
+            </div>
 
-                        <p>
-                            A command-line Python number guessing tournament featuring
-                            multiple players, rounds, scoring, and winner selection.
-                        </p>
-                    </div>
-
-                    <!-- Project 3 -->
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Rock Paper Scissors</h3>
-                            <span>Python</span>
-                        </div>
-
-                        <p>
-                            A Python-based Rock Paper Scissors game where players
-                            compete against the computer with instant results.
-                        </p>
-                    </div>
-
-                    <!-- Project 4 -->
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Voting System</h3>
-                            <span>Python</span>
-                        </div>
-
-                        <p>
-                            A Python-based Electronic Voting Machine project with
-                            file handling for vote storage, result calculation,
-                            winner detection, and election history.
-                        </p>
-                    </div>
-
-                    <!-- Project 5 -->
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Library Management System</h3>
-                            <span>Python</span>
-                        </div>
-
-                        <p>
-                            A Python-based Library Management System with
-                            different versions, starting from a basic implementation.
-                        </p>
-                    </div>
-
-                </div>
-            </section>
-
-            <!-- Certificates Section -->
-            <section id="certificate" class="certificates-section">
-
-                <h2>Certificates & Achievements</h2>
-
-                <p class="section-subtitle">
-                    Certifications and achievements from my learning journey.
-                </p>
-
-                <div class="certificates-container">
-
-                    <!-- Certificate 1 -->
-                    <div class="certificate-card">
-                        <h3>Python Basic</h3>
-                        <p class="certificate-issuer">HackerRank</p>
-                        <p>
-                            Certificate demonstrating basic Python programming
-                            and problem-solving skills.
-                        </p>
-
-                        <a href="https://www.hackerrank.com/certificates/186a7d7c87c5" target="_blank" class="certificate-link">
-                            View Certificate →
-                        </a>
-                    </div>
+        </section>
 
 
-                    <!-- Certificate 2 -->
-                    <div class="certificate-card">
-                        <h3>AI Tools Workshop</h3>
-                        <p class="certificate-issuer">Be10x</p>
-                        <p>
-                            Completed an AI Tools workshop focused on using
-                            modern AI tools and productivity techniques.
-                        </p>
-                    </div>
+        <!-- CONTACT SECTION -->
+
+        <section id="contact" class="section">
+
+            <div class="section-heading">
+
+                <p>GET IN TOUCH</p>
+
+                <h2>Let's Connect</h2>
+
+                <span>
+                    Open to learning opportunities, student projects,
+                    collaborations and technical discussions.
+                </span>
+
+            </div>
 
 
-                    <!-- Certificate 3 -->
-                    <div class="certificate-card">
-                        <h3>Top Prompt Creator</h3>
-                        <p class="certificate-issuer">Google</p>
-                        <p>
-                            Certification and recognition for prompt creation
-                            and effective use of AI prompting techniques.
-                        </p>
-                    </div>
+            <div class="contact-box">
 
-                    <!-- Certificate 4 -->
-                    <div class="certificate-card">
-                        <h3>IBM SkillsBuild</h3>
-                        <p class="certificate-issuer">IBM</p>
-                        <p>
-                            Completed IBM SkillsBuild learning and certification
-                            programs covering AI and professional skills.
-                        </p>
+                <div class="contact-links">
 
-                        <a href="https://www.credly.com/users/athrav-singh.222a85c7" target="_blank" class="certificate-link">
-                            View Certificate →
-                        </a>
-                    </div>
+                    <a href="mailto:arpit002007@gmail.com">
+                        ✉ Email Me
+                    </a>
+
+
+                    <a href="https://www.linkedin.com/in/athrav-singh/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        LinkedIn
+
+                    </a>
+
+
+                    <a href="https://github.com/Athravsingh66"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        GitHub
+
+                    </a>
 
                 </div>
 
-            </section>
-                </div>
-                <section id="contacts" class="section contact-section">
-                    <div class="section-heading">
-                        <p>CONTACT</p>
-                        <h2>Let's connect</h2>
-                    </div>
+            </div>
 
-                    <div class="contact-box">
-                        <p>
-                            I am open to learning opportunities, student projects,
-                            collaborations and technical discussions.
-                        </p>
+        </section>
 
-                        <div class="contact-links">
-                           <a href="https://mail.google.com/mail/?view=cm&fs=1&to=arpit002007@gmail.com" target="_blank">Email</a>
-                            <a href="www.linkedin.com/in/athrav-singh" target="_blank">
-                                LinkedIn
-                            </a>
-
-                            <a href="https://github.com/Athravsingh66" target="_blank">
-                                GitHub
-                            </a>
-                        </div>
-                    </div>
-                </section>
     </main>
 
+
+    <!-- FOOTER -->
+
     <footer>
-        <p>© 2026 Athrav Singh. Built with HTML &amp; CSS.</p>
+
+        <p>
+            © 2026 Athrav Singh. All Rights Reserved.
+        </p>
+
+        <p>
+            Designed and Developed with care.
+        </p>
+
     </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        const themeToggle = document.getElementById("themeToggle");
+
+        // Load saved theme
+
+        const savedTheme = localStorage.getItem("portfolio-theme");
+
+        if (savedTheme === "dark") {
+
+            document.body.classList.add("dark-mode");
+            themeToggle.checked = true;
+
+        }
+
+
+        // Change theme
+
+        themeToggle.addEventListener("change", function () {
+
+            if (this.checked) {
+
+                document.body.classList.add("dark-mode");
+
+                localStorage.setItem("portfolio-theme", "dark");
+
+            } else {
+
+                document.body.classList.remove("dark-mode");
+
+                localStorage.setItem("portfolio-theme", "light");
+
+            }
+
+        });
+
+    </script>
+
 </body>
 
 </html>
